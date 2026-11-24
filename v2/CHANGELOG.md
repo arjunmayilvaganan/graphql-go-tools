@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.33.1](https://github.com/wundergraph/graphql-go-tools/compare/v2.33.0...v2.33.1) (2026-11-24)
+
+
+### Bug Fixes
+
+* **plan:** scope key external-state inheritance to ancestors ([#1727](https://github.com/wundergraph/graphql-go-tools/issues/1727)) ([5e5a884](https://github.com/wundergraph/graphql-go-tools/commit/5e5a884e566685072ba0bb8d75f18159564a5254))
+
 ## [2.33.0](https://github.com/wundergraph/graphql-go-tools/compare/v2.32.3...v2.33.0) (2026-11-23)
 
 
